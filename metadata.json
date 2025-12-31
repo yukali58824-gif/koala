@@ -1,0 +1,8 @@
+{
+  "name": "無尾熊學院 (Koala Academy)",
+  "description": "A professional learning platform for AI and Python, focusing on structured roadmaps and high-quality technical content.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
